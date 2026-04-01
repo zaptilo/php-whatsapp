@@ -1,0 +1,26 @@
+{
+    "name": "zaptilo/whatsapp",
+    "description": "Zaptilo WhatsApp Business API SDK for PHP — Send text, media, and template messages via WhatsApp.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["whatsapp", "api", "zaptilo", "sdk", "whatsapp-business", "messaging"],
+    "homepage": "https://zaptilo.ai",
+    "authors": [
+        {
+            "name": "Zaptilo",
+            "email": "connect@zaptilo.ai",
+            "homepage": "https://zaptilo.ai"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Zaptilo\\WhatsApp\\": "src/"
+        }
+    },
+    "minimum-stability": "stable"
+}
